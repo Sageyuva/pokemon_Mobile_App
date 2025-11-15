@@ -1,17 +1,19 @@
 {
   "expo": {
-    "name": "sageleveling",
-    "slug": "sageleveling",
+    "name": "Pokepedia",
+    "slug": "pokepedia",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "sageleveling",
+    "scheme": "pokepedia",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.sage.pokepedia",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +45,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a1f80fa7-5f3c-4b4e-9f27-8fc6d061f757"
+      }
     }
   }
 }
